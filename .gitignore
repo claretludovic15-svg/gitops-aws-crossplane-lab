@@ -21,3 +21,4 @@ Vidéos/
 .bashrc
 .bash_history*
 *.tmp
+.viminfo
