@@ -1,8 +1,0 @@
-apiVersion: storage.cloud.io/v1alpha1
-kind: BucketClaim
-metadata:
-  name: demo-dev-team-bucket
-  namespace: default
-spec:
-  bucketName: enterprise-gitops-aws-bucket-2026
-  region: "eu-west-3"
