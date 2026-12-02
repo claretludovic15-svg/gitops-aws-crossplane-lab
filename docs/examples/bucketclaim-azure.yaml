@@ -1,0 +1,11 @@
+apiVersion: storage.cloud.io/v1alpha1
+kind: BucketClaim
+metadata:
+  name: demo-azure
+  namespace: default
+spec:
+  bucketName: gitopsdemoazure2026
+  region: West Europe
+  compositionSelector:
+    matchLabels:
+      provider: azure
