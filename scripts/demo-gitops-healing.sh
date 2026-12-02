@@ -10,8 +10,8 @@ echo "=== 2. Fanaovana dérive ivelan'ny GitHub ==="
 kubectl label bucketclaim "$CLAIM_NAME" environment=hacked-manual --overwrite
 kubectl get bucketclaim "$CLAIM_NAME" -o jsonpath='{.metadata.labels.environment}{"\n"}'
 
-echo "=== 3. Fiandrasana ny selfHeal ArgoCD (15s) ==="
-sleep 15
+echo "=== 3. Fiandrasana ny selfHeal ArgoCD (30s) ==="
+sleep 30
 kubectl get bucketclaim "$CLAIM_NAME" -o jsonpath='{.metadata.labels.environment}{"\n"}'
 
 echo "=== 4. Fanamarinana BC -> XB ==="
