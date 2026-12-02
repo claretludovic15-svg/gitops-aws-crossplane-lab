@@ -1,0 +1,20 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: argocd-notifications-cm
+  namespace: argocd
+data:
+  service.webhook.discord: |
+    url: $discord-webhook-url
+    headers:
+      - name: Content-Type
+        value: application/json
+  template.drift-detected: |
+    webhook:
+      discord:
+        method: POST
+        body: |
+          {"content": ":warning: Application **{{.app.metadata.name}}** : statut {{.app.status.sync.status}} / santé {{.app.status.health.status}}. L'auto-remédiation ArgoCD corrige la dérive."}
+  trigger.on-out-of-sync: |
+    - when: app.status.sync.status == 'OutOfSync'
+      send: [drift-detected]
