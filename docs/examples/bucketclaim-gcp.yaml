@@ -1,0 +1,11 @@
+apiVersion: storage.cloud.io/v1alpha1
+kind: BucketClaim
+metadata:
+  name: demo-gcp
+  namespace: default
+spec:
+  bucketName: gitops-demo-gcp-2026
+  region: EU
+  compositionSelector:
+    matchLabels:
+      provider: gcp
