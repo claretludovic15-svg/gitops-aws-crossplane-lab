@@ -1,24 +1,25 @@
-.kube/
-.ssh/
-.bash_history
-.cache/
-.config/
-.local/
-snap/
-Bureau/
-Documents/
-Images/
-Modèles/
-Musique/
-Public/
-Téléchargements/
-Vidéos/
+# OpenTofu / Terraform
+**/.terraform/*
 *.tfstate
 *.tfstate.*
-.terraform/
+crash.log
+*.tfvars
+*.tfvars.json
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraformrc
+terraform.rc
+
+# Secrets et identifiants
+.env
+*.pem
+*.key
 .git-credentials
-.gitconfig
-.bashrc
-.bash_history*
+aws-creds*
+
+# Fichiers temporaires et outils locaux
+*.swp
 *.tmp
-.viminfo
+.claude/
