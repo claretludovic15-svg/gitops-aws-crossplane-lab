@@ -7,5 +7,5 @@ metadata:
     managed-by: gitops
     environment: production-lab
 spec:
-  bucketName: gitops-demo-live-<isa-4>
+  bucketName: gitops-demo-live-5860
   region: us-east-1
